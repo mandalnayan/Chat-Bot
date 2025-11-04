@@ -1,0 +1,15 @@
+<?page title="new page title" contentType="text/html;charset=UTF-8"?>
+<zk>
+<window title="new page title" border="normal">
+<menubar>
+	<menu label="File">
+		<menupopup>
+			<menuitem label="New" />
+			<menuseparator />
+			<menuitem label="Open" />
+		</menupopup>
+	</menu>
+	<menuitem label="About" />
+</menubar>
+</window>
+</zk>

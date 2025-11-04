@@ -1,0 +1,8 @@
+<?page title="new page title" contentType="text/html;charset=UTF-8"?>
+<zk>
+<window title="new page title" border="normal" apply="com.iispl.controller.EventQueueController">
+<textbox placeholder="UserName" id = "userName"/>
+<!-- <textbox placeholder="Password" id = "password"/> -->
+<button id = "submit" label="Submit"/>
+</window>
+</zk>

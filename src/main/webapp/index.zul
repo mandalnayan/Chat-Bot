@@ -1,0 +1,27 @@
+<?page title="Auto Generated index.zul"?>
+<window title="Hello World!!" border="normal" id="W1"
+	apply="com.iispl.controller.ControllerComposer">
+
+	<button id="b1">B1</button>
+	<button id="b2">B2</button>
+	<button id="b3">B3</button>
+
+	<window id="W2">
+		<button id="b1">B4</button>
+		<button id="b2">B5</button>
+		<button id="b3">B6</button>
+	</window>
+     
+	<hbox>
+		<fileupload label="Upload image" id="fimage" upload="true"/>
+		
+		<space />
+		<button id="saveImage" label="Save" />
+	</hbox>
+	
+
+<window>
+<include src = "menubar.zul"></include>
+</window>
+	
+</window>
